@@ -1,0 +1,16 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.venv/
+__pycache__/
+data/
+*.pyc
+.DS_Store
+/paper_trading/
+.env
+.env.*
+!.env.example
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.gravitas/
